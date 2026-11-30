@@ -6,3 +6,7 @@ Représentation du cadre commun du mode produit de la sous-direction projets pro
 - **Version à plat** : `Cadre-commun-mode-produit-A3.pdf` (A3 paysage, pour l'impression) et `Cadre-commun-mode-produit-A3.png` (pour une présentation). Elle est aussi accessible depuis la page, onglet « Version à plat ».
 
 La page est autonome : un seul fichier HTML, sans dépendance à installer.
+
+## Version de test
+
+Le dossier `v2/` contient une version de test, publiée sur `/v2/`, pour préparer les prochaines mises à jour sans toucher à la version actuelle.
