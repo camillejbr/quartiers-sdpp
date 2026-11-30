@@ -22,25 +22,25 @@
 :root{
   --page:#FFFFFF; --paper:#FFFFFF; --city:#EEEEEE; --block:#E5E5E5; --street:#FFFFFF;
   --ink:#161616; --ink-2:#3A3A3A; --muted:#666666; --line:#DDDDDD; --tram:#161616; --on-q:#FFFFFF; --park:#E6F4D9; --tree:#68A532; --tree-2:#447049; --tree-3:#00A95F; --water:#DAE6FD; --water-edge:#A1C0F6; --dsfr:#000091; --tag:#EEEEEE; --tag-h:#DDDDDD; --tag-bg:#E3E3FD; --tag-bg-h:#C1C1FB; --tag-txt:#000091; --tag-on:#000091; --tag-on-h:#1212FF; --tag-on-txt:#F5F5FE; --alt:#F6F6F6; --lot:#F0F0F0; --lot-edge:#DDDDDD; --bd-1:#E5E5E5; --bd-2:#DDDDDD; --bd-3:#CECECE;
-  --q1:#C3992A; --q2:#000091; --q3:#A558A0; --q4:#417DC4; --q5:#CE614A; --q6:#666666; --q7:#009081; --q8:#E4794A; --e1:#009099; --e2:#465F9D; --e3:#C08C65;
+  --q1:#C3992A; --q2:#000091; --q3:#A558A0; --q4:#417DC4; --q5:#CE614A; --q6:#666666; --q7:#009081; --q8:#E4794A; --e1:#009099; --e2:#465F9D; --e3:#C08C65; --e4:#7D4E5B; --e5:#CE0500; --a1:var(--q1); --a2:var(--q1); --a3:var(--q1); --a4:var(--q1);
   --font:"Marianne", "Segoe UI", system-ui, -apple-system, sans-serif; --serif:"Spectral", Georgia, "Times New Roman", serif;
   --r:0;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
   --page:#161616; --paper:#1E1E1E; --city:#242424; --block:#2A2A2A; --street:#2A2A2A;
   --ink:#EEEEEE; --ink-2:#CECECE; --muted:#929292; --line:#353535; --tram:#DDDDDD; --on-q:#161616; --park:#1F2B1B; --tree:#447049; --tree-2:#2F4A2C; --tree-3:#68A532; --water:#1D2437; --water-edge:#2A3C6B; --dsfr:#8585F6; --tag:#2A2A2A; --tag-h:#353535; --tag-bg:#1B1B35; --tag-bg-h:#3A3A68; --tag-txt:#8585F6; --tag-on:#8585F6; --tag-on-h:#B1B1F9; --tag-on-txt:#000091; --alt:#242424; --lot:#222222; --lot-edge:#353535; --bd-1:#2E2E2E; --bd-2:#353535; --bd-3:#3E3E3E;
-  --q1:#D8B24B; --q2:#8585F6; --q3:#C383BF; --q4:#6F9DDB; --q5:#E18B76; --q6:#929292; --q7:#21AB8E; --q8:#F09A73; --e1:#34BAB5; --e2:#8B9EDB; --e3:#E2B998;
+  --q1:#D8B24B; --q2:#8585F6; --q3:#C383BF; --q4:#6F9DDB; --q5:#E18B76; --q6:#929292; --q7:#21AB8E; --q8:#F09A73; --e1:#34BAB5; --e2:#8B9EDB; --e3:#E2B998; --e4:#E18B9E; --e5:#FF5655;
   color-scheme:dark }}
 :root[data-theme="dark"]{
   --page:#161616; --paper:#1E1E1E; --city:#242424; --block:#2A2A2A; --street:#2A2A2A;
   --ink:#EEEEEE; --ink-2:#CECECE; --muted:#929292; --line:#353535; --tram:#DDDDDD; --on-q:#161616; --park:#1F2B1B; --tree:#447049; --tree-2:#2F4A2C; --tree-3:#68A532; --water:#1D2437; --water-edge:#2A3C6B; --dsfr:#8585F6; --tag:#2A2A2A; --tag-h:#353535; --tag-bg:#1B1B35; --tag-bg-h:#3A3A68; --tag-txt:#8585F6; --tag-on:#8585F6; --tag-on-h:#B1B1F9; --tag-on-txt:#000091; --alt:#242424; --lot:#222222; --lot-edge:#353535; --bd-1:#2E2E2E; --bd-2:#353535; --bd-3:#3E3E3E;
-  --q1:#D8B24B; --q2:#8585F6; --q3:#C383BF; --q4:#6F9DDB; --q5:#E18B76; --q6:#929292; --q7:#21AB8E; --q8:#F09A73; --e1:#34BAB5; --e2:#8B9EDB; --e3:#E2B998;
+  --q1:#D8B24B; --q2:#8585F6; --q3:#C383BF; --q4:#6F9DDB; --q5:#E18B76; --q6:#929292; --q7:#21AB8E; --q8:#F09A73; --e1:#34BAB5; --e2:#8B9EDB; --e3:#E2B998; --e4:#E18B9E; --e5:#FF5655;
   color-scheme:dark }
 /* la version à plat est toujours claire (impression) */
 :root.poster-mode{
   --page:#FFFFFF; --paper:#FFFFFF; --city:#EEEEEE; --block:#E5E5E5; --street:#FFFFFF;
   --ink:#161616; --ink-2:#3A3A3A; --muted:#666666; --line:#DDDDDD; --tram:#161616; --on-q:#FFFFFF; --park:#E6F4D9; --tree:#68A532; --tree-2:#447049; --tree-3:#00A95F; --water:#DAE6FD; --water-edge:#A1C0F6; --dsfr:#000091; --tag:#EEEEEE; --tag-h:#DDDDDD; --tag-bg:#E3E3FD; --tag-bg-h:#C1C1FB; --tag-txt:#000091; --tag-on:#000091; --tag-on-h:#1212FF; --tag-on-txt:#F5F5FE; --alt:#F6F6F6; --lot:#F0F0F0; --lot-edge:#DDDDDD; --bd-1:#E5E5E5; --bd-2:#DDDDDD; --bd-3:#CECECE;
-  --q1:#C3992A; --q2:#000091; --q3:#A558A0; --q4:#417DC4; --q5:#CE614A; --q6:#666666; --q7:#009081; --q8:#E4794A; --e1:#009099; --e2:#465F9D; --e3:#C08C65;
+  --q1:#C3992A; --q2:#000091; --q3:#A558A0; --q4:#417DC4; --q5:#CE614A; --q6:#666666; --q7:#009081; --q8:#E4794A; --e1:#009099; --e2:#465F9D; --e3:#C08C65; --e4:#7D4E5B; --e5:#CE0500; --a1:var(--q1); --a2:var(--q1); --a3:var(--q1); --a4:var(--q1);
   color-scheme:light }
 
 *{box-sizing:border-box}
@@ -158,6 +158,9 @@ kbd{font-family:inherit;border:1px solid var(--line);border-bottom-width:2px;bor
 .flowkey::before{content:"";position:absolute;left:0;top:50%;width:16px;border-top:3px solid var(--ink-2)}
 .flowkey.dash::before{border-top-style:dashed}
 .halo{}
+.fnline{margin:2px 0 0;font-family:var(--serif);font-style:italic;font-weight:400;color:var(--c,var(--ink-2));font-size:17px;line-height:1.3}
+.card .fnline{font-size:13px}
+.qd.stand{cursor:pointer}
 .serif{font-family:var(--serif);font-style:italic;font-weight:400}
 em,i,.ital{font-family:var(--serif);font-style:italic;font-weight:400}
 h1{font-family:var(--font);font-weight:700;letter-spacing:-.01em}
@@ -172,6 +175,7 @@ h1{font-family:var(--font);font-weight:700;letter-spacing:-.01em}
 .qd.sel .terr{stroke:var(--qc);stroke-width:7}
 @media (prefers-reduced-motion: reduce){ .qd,.avenue{transition:none} .tramcar{display:none} }
 
+/* bandeau version de test (notice DSFR, info) */
 /* version à plat : la feuille porte déjà le titre, on ne garde que le sélecteur d'affichage */
 .poster-mode .top>div:first-child{display:none}
 .poster-mode .top{justify-content:flex-end}
@@ -337,9 +341,9 @@ html.present #present{background:var(--dsfr);color:#fff}
         <div class="lg-group" data-mode="base">
           <p class="lg-title">Lire la ville</p>
           <ul>
-            <li><i class="lg-c"></i>Au centre : les acteurs et l’écosystème</li>
+            <li><i class="lg-c"></i>Au centre : la halle du marché et ses stands</li>
             <li><i class="lg-t"></i>Ligne produit : la boucle continue</li>
-            <li><i class="lg-w"></i>Remparts : sécurité et conformité, partout</li>
+            <li><i class="lg-w"></i>Remparts et donjon : sécurité et architecture</li>
             <li><i class="lg-e"></i>Hors les murs : territoires voisins</li>
           </ul>
         </div>
@@ -373,45 +377,47 @@ html.present #present{background:var(--dsfr);color:#fff}
 </section>
 
 <script>
+/* name = petit nom du quartier (affiché en grand) ; fn = sa fonction (en petit, en italique) */
 const Q = {
-  q1:{n:1,name:"Acteurs & écosystème",l1:"Acteurs",l2:"& écosystème",short:"Acteurs",place:"La halle du marché",keys:"Équipe · Usagers · Sponsor",
-    lead:"Ceux qui font et ceux pour qui on fait : une équipe pluridisciplinaire et autonome, et des utilisateurs impliqués à chaque étape.",
-    text:"Le designer conçoit et teste les parcours, le PO (avec le PPO) priorise selon les besoins utilisateurs, et les développeurs construisent le service. Les utilisateurs participent au cadrage, aux ateliers, aux tests de prototypes et à la revue des incréments. Le PO est leur porte-parole dans l’équipe ; les référents métier alimentent le PPO en expertise métier et en contraintes réelles.",
+  q1:{n:1,name:"La halle du marché",fn:"Acteurs & écosystème",short:"La halle du marché",place:"La halle du marché",keys:"Équipe · Sponsor · Utilisateurs · Usagers",
+    lead:"Ceux qui font et ceux pour qui on fait : une équipe produit pluridisciplinaire et autonome, et des utilisateurs impliqués à chaque étape.",
+    text:"La halle est organisée en quatre stands, parce que ces acteurs n’ont pas les mêmes liens avec le reste de la ville. L’équipe produit réunit le métier et le SNUM : on ne repart pas dans une séparation entre les deux.",
     sections:[
+      {title:"Les quatre stands",items:[
+        ["Équipe produit (métier + SNUM)","Les profils de l’équipe, y compris les référents, experts et facilitateurs métier. En lien avec la mairie, le laboratoire, le chantier, le réseau de transport et l’observatoire."],
+        ["Sponsor produit et DG métier","Garantissent le mandat, les moyens et les arbitrages stratégiques. En lien avec la mairie (CMI) et la DSPN (par exemple via le CRN)."],
+        ["Utilisateurs (utilisateurs proches)","Intégrés à la conception au laboratoire de recherche ; répondent aux enquêtes de l’observatoire."],
+        ["Usagers (utilisateurs éloignés)","Répondent aux enquêtes de l’observatoire : agents, citoyens, professionnels…"]]},
       {title:"L’équipe produit",roles:"team"},
-      {title:"L’écosystème utilisateurs",items:[
-        ["Usagers finaux","Valident l’utilité réelle et l’usage du service : agents des services déconcentrés ou d’administration centrale, citoyens, professionnels…"],
-        ["Référents métier","Apportent la connaissance des processus et des règles."],
-        ["Panel d’utilisateurs","Participent aux entretiens, tests et co-conceptions."],
-        ["Sponsor","Garantit le mandat, les moyens et les arbitrages stratégiques."]]},
       {title:"Éléments clés",items:[
         ["Personas","Profils types des utilisateurs."],
         ["Parcours utilisateurs","Les étapes clés pour accomplir une tâche."],
         ["Retours utilisateurs","Feedback, enquêtes de satisfaction, entretiens, tests utilisateurs."]]}],
-    cx:[["q3","Les retours utilisateurs alimentent la conception."],["q8","Les retours qualitatifs alimentent les indicateurs."],["q2","Les besoins utilisateurs influencent les décisions du CMI."]],
-    poster:["<b>Équipe :</b> product manager, product owner, proxy PO, designer UX/UI, lead tech, développeur·ses, DevOps, chargé·e de déploiement, data analyst, data ingénieur·e","<b>Utilisateurs :</b> usagers finaux, référents métier, panel d’utilisateurs, sponsor","<b>Outils :</b> personas, parcours utilisateurs, retours utilisateurs"]},
-  q2:{n:2,name:"Gouvernance",l1:"Gouvernance",l2:"",short:"Gouvernance",place:"La mairie",keys:"Vision · Feuille de route · CMI",
+    cx:[["q2","Les besoins des utilisateurs et du métier pèsent dans les décisions du CMI."],["q3","Les utilisateurs participent à la recherche et à la conception."],["q4","L’équipe produit construit le service."],["q5","L’équipe produit livre et met en production."],["q8","Utilisateurs et usagers répondent aux enquêtes ; l’équipe suit les indicateurs."]],
+    poster:["<b>Équipe produit (métier + SNUM) :</b> PM, PO, proxy PO, designer, lead tech, dev, DevOps, data analyst et ingénieur·e, chargé·e de déploiement, référents métier","<b>Sponsor produit et DG métier :</b> mandat, moyens, arbitrages","<b>Utilisateurs</b> (proches) et <b>usagers</b> (éloignés)"]},
+  q2:{n:2,name:"La mairie",fn:"Gouvernance",short:"La mairie",place:"La mairie",keys:"Vision · Feuille de route · CMI",
     lead:"Le cœur stratégique de la ville : il valide et alimente tous les autres quartiers.",
     text:"La gouvernance fixe le cap et donne les moyens : le budget pour les développements, les priorités pour les indicateurs.",
     sections:[{title:"Éléments clés",items:[
       ["Vision produit","Énoncé clair de l’ambition, des usagers, des macro-services et des principes."],
       ["Feuille de route pluriannuelle (FDR)","Document stratégique qui décrit la trajectoire pluriannuelle : incréments, jalons à valeur, impact mesuré par des indicateurs, budgets."],
       ["Comité ministériel d’investissement (CMI)","Comité produit qui valide les investissements, les moyens et les priorités."]]}],
-    cx:[["all","Valide et alimente tous les quartiers : budget pour le développement, priorités pour les indicateurs."],["q3","La vision produit guide la capture du besoin."]],
+    cx:[["all","Valide et alimente tous les quartiers : budget pour le développement, priorités pour les indicateurs."],["q3","La vision produit guide la recherche et la conception."]],
     poster:["<b>Vision produit :</b> ambition, usagers, macro-services, principes","<b>Feuille de route pluriannuelle :</b> incréments, jalons à valeur, indicateurs, budgets","<b>CMI :</b> valide les investissements, les moyens et les priorités"]},
-  q3:{n:3,name:"Capture du besoin & design",l1:"Capture du besoin",l2:"& design",short:"Besoin & design",place:"L’atelier d’artiste",keys:"Recherche · Maquettes · Backlog",
-    lead:"Comprendre le problème réel des usagers avant de concevoir la solution.",
-    text:"Ce quartier couvre l’investigation et la conception centrée utilisateur : recherche utilisateur (entretiens, ateliers) pour déterminer le problème, prototypage, définition des parcours et des indicateurs d’impact. Selon le produit, cette étape peut être précédée d’un cadrage global qui cerne la totalité du projet : coût, risques et trajectoire dans les feuilles de route.",
+  q3:{n:3,name:"Le laboratoire de recherche",fn:"Capture du besoin & design",short:"Le laboratoire",place:"Le laboratoire de recherche",keys:"Recherche · Maquettes · MVP",
+    lead:"Comprendre le problème réel des usagers avant de concevoir la solution : la recherche utilisateur est l’essentiel du travail.",
+    text:"Ce quartier couvre l’investigation et la conception : recherche utilisateur (entretiens, ateliers) pour déterminer le problème, prototypage, définition des parcours, conception technique et définition du MVP. Selon le produit, cette étape peut être précédée d’un cadrage global : coût, risques et trajectoire dans les feuilles de route.",
     sections:[{title:"Éléments clés",items:[
-      ["Ateliers de co-conception","Avec les utilisateurs et les parties prenantes, pour déterminer le problème utilisateur."],
+      ["Recherche utilisateur et ateliers de co-conception","Avec les utilisateurs et les parties prenantes, pour déterminer le problème utilisateur."],
       ["Maquettes","Wireframes et prototypes cliquables (par exemple sur Figma)."],
-      ["Backlog produit","Liste des fonctionnalités priorisées."]]}],
+      ["Conception technique","Contraintes techniques, systèmes existants, choix d’architecture (avec l’architecte, à venir)."],
+      ["Priorisation et définition du MVP","Fonctionnalités, périmètre, produit minimum viable (PMV) : ce qu’on livre en premier."]]}],
     note:"L’équipe ne part pas d’une solution imposée : elle instruit un problème réel, recueille les besoins et formule des hypothèses testables. Le design intervient sur toute la durée de vie du produit, pas seulement en amont.",
-    cx:[["q4","Les maquettes et le backlog alimentent les sprints Scrum."],["q1","Les tests utilisateurs valident les maquettes."],["q2","La vision produit guide la capture du besoin."],["q8","Les indicateurs d’impact sont définis dès la conception."]],
-    poster:["<b>Recherche utilisateur :</b> entretiens, ateliers, définition du problème","<b>Co-conception</b> avec usagers et parties prenantes","<b>Maquettes</b> et prototypes cliquables, parcours utilisateurs","<b>Backlog</b> priorisé et indicateurs d’impact","Peut être précédé d’un <b>cadrage global</b> : coût, risques, trajectoire"]},
-  q4:{n:4,name:"Conception & développement agile",l1:"Conception",l2:"& développement agile",short:"Conception & dev",place:"Le chantier",keys:"Sprints · MVP · Rituels Scrum",
+    cx:[["q4","Les maquettes, la conception technique et le périmètre du MVP alimentent le backlog et les sprints."],["q1","Les tests utilisateurs valident les maquettes."],["q2","La vision produit guide la recherche et la conception."],["q8","Les indicateurs d’impact sont définis dès la conception."]],
+    poster:["<b>Recherche utilisateur :</b> entretiens, co-conception","<b>Maquettes</b>, prototypes, parcours","<b>Conception technique :</b> contraintes, existant","<b>Priorisation et MVP :</b> fonctionnalités, périmètre","Éventuel <b>cadrage global</b> : coût, risques, trajectoire"]},
+  q4:{n:4,name:"Le chantier",fn:"Conception & développement agile",short:"Le chantier",place:"Le chantier",keys:"Backlog · Sprints · Tests",
     lead:"Le cœur opérationnel : construire par incréments utiles, au rythme des sprints.",
-    text:"Développement du MVP et des fonctionnalités, sprints (planification, revue, rétrospective) et priorisation du backlog.",
+    text:"Développement du MVP et des fonctionnalités, sprints (planification, revue, rétrospective), backlog produit et tests.",
     sections:[
       {title:"Rituels",items:[
         ["Sprint planning · début de sprint","Choisir un objectif de sprint et un incrément à livrer."],
@@ -422,94 +428,135 @@ const Q = {
         ["Rétrospective · fin de sprint","Améliorer la manière de travailler."],
         ["Démonstration publique · régulière","Transparence, feedback et adoption."]]},
       {title:"Éléments clés",items:[
-        ["Backlog produit","Liste des user stories priorisées."],
-        ["MVP","Version minimale viable du produit."],
+        ["Backlog produit","Liste des user stories priorisées, vivante tout au long du produit."],
+        ["MVP","Version minimale viable du produit, puis incréments."],
+        ["Stratégie de test et tests","Tests unitaires, fonctionnels et de non-régression, prévus dès la conception des user stories."],
         ["Indicateurs d’impact","Chaque fonctionnalité est reliée à ce qu’elle doit changer."]]}],
     note:"Le backlog est vivant et des incréments utiles sont livrés régulièrement. Pas de cahier des charges figé : les priorités évoluent selon les retours du terrain et les mesures d’impact. Les rituels restent au service de la valeur produite, pas d’une mécanique administrative.",
-    cx:[["q5","Le code est poussé vers le pipeline CI/CD."],["q3","Le backlog est alimenté par les besoins utilisateurs."],["q8","Les fonctionnalités développées sont mesurées via les indicateurs."]],
-    poster:["<b>Rituels :</b> sprint planning, daily, raffinage du backlog, ateliers utilisateurs, sprint review, rétrospective, démonstration publique","<b>MVP</b> puis incréments utiles livrés régulièrement","<b>Backlog vivant</b> : pas de cahier des charges figé"]},
-  q5:{n:5,name:"Intégration continue",l1:"Intégration",l2:"continue",short:"Intégration continue",place:"La gare",keys:"CI/CD · Environnements · Cloud",
-    lead:"Industrialiser la livraison : chaque évolution est testée et déployée automatiquement.",
-    text:"Pipeline CI/CD (intégration et livraison continues), environnements de développement, de test et de production, hébergement cloud.",
+    cx:[["q5","Le code est poussé vers le pipeline CI/CD."],["q3","Le backlog est alimenté par la recherche et la conception."],["q7","Le service est conçu pour être exploité : maintenabilité, supervision, documentation."],["q8","Les fonctionnalités développées sont mesurées via les indicateurs."]],
+    poster:["<b>Rituels :</b> sprint planning, daily, raffinage du backlog, ateliers utilisateurs, sprint review, rétrospective, démonstration publique","<b>Backlog produit</b> vivant, <b>MVP</b> puis incréments","<b>Stratégie de test et tests</b> : unitaires, fonctionnels, non-régression"]},
+  q5:{n:5,name:"Le réseau de transport",fn:"Intégration continue",short:"Le réseau de transport",place:"Le réseau de transport",keys:"CI/CD · Environnements · Green IT",
+    lead:"Industrialiser la livraison : chaque évolution circule, est testée et déployée automatiquement.",
+    text:"Pipeline CI/CD (intégration et livraison continues), environnements de développement, de test et de production, hébergement cloud, sur site ou en SaaS.",
     sections:[{title:"Éléments clés",items:[
       ["Pipeline CI/CD","Automatisation des tests et des déploiements (par exemple GitLab CI, Jenkins)."],
-      ["Environnements","Développement, recette, pré-production, production."],
-      ["Chargé·e de déploiement","Supervise les mises en production et les rollbacks."]]}],
-    note:"Chaque évolution passe par le dépôt de code, l’intégration continue, les tests, puis un déploiement automatisé sur le cloud.",
-    cx:[["q7","Les déploiements sont surveillés en production."],["q4","Le code est intégré et déployé."],["q6","Les déploiements respectent les normes SSI."]],
-    poster:["<b>Pipeline CI/CD :</b> tests et déploiements automatisés (GitLab CI, Jenkins)","<b>Environnements :</b> développement, recette, pré-production, production","<b>Hébergement cloud</b>","<b>Chargé·e de déploiement :</b> mises en production et rollbacks"]},
-  q6:{n:6,name:"Sécurité & conformité",short:"Sécurité & conformité",place:"Les remparts",keys:"SSI · RGAA · RGPD · Souveraineté",
+      ["Environnements","Développement, recette, pré-production, production ; cloud, sur site (on-premise) ou SaaS."],
+      ["Stratégie de test et tests d’intégration","Tests automatisés dans la chaîne, dont les tests d’intégration des interfaces."],
+      ["Green IT et FinOps","Sobriété des environnements et maîtrise des coûts d’hébergement."],
+      ["DevOps","Supervise les mises en production et les rollbacks."]]}],
+    note:"Chaque évolution passe par le dépôt de code, l’intégration continue, les tests, puis un déploiement automatisé. On montre le mouvement : ici, rien ne s’arrête.",
+    cx:[["q7","Les déploiements sont surveillés en production."],["q4","Le code est intégré et déployé."],["q6","Les déploiements respectent les règles de sécurité et d’architecture."]],
+    poster:["<b>Pipeline CI/CD :</b> tests et déploiements automatisés (GitLab CI, Jenkins)","<b>Environnements :</b> développement, recette, pré-production, production ; cloud, sur site, SaaS","<b>Tests d’intégration</b> des interfaces","<b>Green IT et FinOps</b>","<b>DevOps :</b> mises en production et rollbacks"]},
+  q6:{n:6,name:"Les remparts",fn:"Sécurité & architecture",short:"Les remparts",place:"Les remparts",keys:"SSI · Architecture · RGPD · Souveraineté",
     lead:"Protéger toute la ville, dès la conception et non en fin de projet.",
-    text:"La sécurité des systèmes d’information (dont l’homologation), l’accessibilité et la protection des données sont des thèmes transversaux, présents dans tous les quartiers.",
+    text:"La sécurité des systèmes d’information (dont l’homologation), l’architecture et la protection des données sont des thèmes transversaux, présents dans tous les quartiers.",
     sections:[
       {title:"Les quatre tours",items:[
         ["SSI","Analyse de risque, mesures de sécurité, gestion des accès et des secrets, journalisation, plan de reprise, homologation."],
-        ["Accessibilité (RGAA)","Conformité intégrée dans les maquettes, les user stories, les composants et les tests ; audit et déclaration d’accessibilité."],
+        ["Architecture","Cohérence des systèmes, urbanisation, standards et interfaces (avec l’architecte, à venir)."],
         ["RGPD","Minimisation des données, finalités documentées, registre des traitements, information des personnes, exercice des droits, avis du DPO lorsque nécessaire."],
         ["Souveraineté et réutilisation","Code ouvert lorsque possible, standards ouverts, API documentées, architecture modulaire."]]},
       {title:"Éléments clés",items:[
         ["Audits SSI","Vérification des vulnérabilités (par exemple avec Snyk)."],
-        ["Audits RGAA","Vérification de la conformité accessibilité."],
-        ["Analyse RGPD","Vérification de la conformité."]]}],
+        ["Analyse RGPD","Vérification de la conformité."],
+        ["Veille et alertes","Le CSIRT alerte sur les failles de sécurité."]]}],
     cx:[["all","Thèmes transversaux, présents dans tous les quartiers dès la conception."]],
-    poster:["<b>SSI :</b> analyse de risque, accès et secrets, journalisation, plan de reprise, homologation","<b>Accessibilité :</b> RGAA dans les maquettes, user stories, composants et tests ; audit et déclaration","<b>RGPD :</b> minimisation, registre des traitements, droits des personnes, avis du DPO","<b>Souveraineté :</b> code ouvert, standards ouverts, API documentées, architecture modulaire"]},
-  q7:{n:7,name:"Run & observabilité",l1:"Run",l2:"& observabilité",short:"Run",place:"La tour de contrôle",keys:"Supervision · Logs · Alertes",
-    lead:"Faire vivre le service en production : détecter, comprendre, corriger, améliorer.",
-    text:"Supervision (Prometheus, Grafana), observabilité (centralisation des logs, alertes) et support technique.",
+    poster:["<b>SSI :</b> analyse de risque, accès, journalisation, reprise, homologation","<b>Architecture :</b> cohérence des systèmes, standards, interfaces","<b>RGPD :</b> minimisation, registre, droits des personnes","<b>Souveraineté :</b> code et standards ouverts, API documentées"]},
+  q7:{n:7,name:"L’usine",fn:"Run, maintenabilité & observabilité",short:"L’usine",place:"L’usine",keys:"Exploitation · Maintenance · Supervision",
+    lead:"Faire tourner le service tous les jours : exploiter, maintenir, détecter, corriger. C’est 80 % du travail.",
+    text:"Exploitation et maintenance au quotidien, supervision (Prometheus, Grafana), observabilité (centralisation des logs, alertes) et support technique.",
     sections:[{title:"Éléments clés",items:[
-      ["Supervision","Disponibilité, performances (temps de réponse, taux d’erreur), incidents, capacity planning."],
+      ["Exploitation","L’essentiel du travail : faire tourner le service, support utilisateurs, correctifs, documentation et transfert de compétences."],
+      ["Maintenabilité","Mises à jour, montées de version, dette technique, évolutions."],
+      ["Supervision","Disponibilité, performances, incidents, capacity planning."],
+      ["Indicateurs techniques","Temps de réponse, taux d’erreur, engagements de service (SLA)."],
       ["Observabilité","Logs centralisés (ELK, Loki), métriques métier et techniques, traces distribuées, tableaux de bord."],
-      ["Alertes","Notifications proactives (par exemple Alertmanager)."],
-      ["Mesure d’impact","Adoption, taux de réussite des parcours, satisfaction, gains de service public."],
-      ["Exploitation","Support utilisateurs, correctifs, évolutions, documentation et transfert de compétences."]]}],
-    note:"Le run n’est pas une phase de maintenance descendante : il prolonge le mode produit. La supervision détecte les incidents, l’observabilité explique leur cause, la mesure d’impact oriente les prochaines priorités, et le comité produit décide du réinvestissement.",
-    cx:[["q8","Les données techniques alimentent les indicateurs."],["q5","Les déploiements sont surveillés."],["q2","Les performances sont rapportées au CMI."]],
-    poster:["<b>Supervision :</b> disponibilité, performances, incidents, capacity planning (Prometheus, Grafana)","<b>Observabilité :</b> logs centralisés, métriques, traces, tableaux de bord (ELK, Loki)","<b>Alertes</b> proactives (Alertmanager)","<b>Exploitation :</b> support, correctifs, évolutions, documentation"]},
-  q8:{n:8,name:"Impact & mesure",l1:"Impact",l2:"& mesure",short:"Impact",place:"L’observatoire",keys:"Adoption · Satisfaction · Jalons",
-    lead:"Mesurer ce que le produit change vraiment, pour décider de la suite.",
-    text:"Mesure des indicateurs, analyse des retours utilisateurs et suivi des jalons à valeur.",
+      ["Alertes","Notifications proactives (par exemple Alertmanager)."]]}],
+    note:"Le run n’est pas une phase de maintenance descendante : il prolonge le mode produit. La supervision détecte les incidents, l’observabilité explique leur cause, et ce qu’on apprend en production repart vers le chantier.",
+    cx:[["q8","Les données techniques alimentent les indicateurs."],["q5","Les déploiements sont surveillés."],["q4","Les incidents et anomalies remontent dans le backlog."],["q2","Les performances sont rapportées au CMI."]],
+    poster:["<b>Exploitation :</b> faire tourner le service, support, correctifs, documentation","<b>Maintenabilité :</b> mises à jour, dette technique, évolutions","<b>Supervision :</b> disponibilité, performances, SLA (Prometheus, Grafana)","<b>Observabilité :</b> logs, métriques, traces, alertes"]},
+  q8:{n:8,name:"L’observatoire",fn:"Impact utilisateur & mesure de la qualité produit",short:"L’observatoire",place:"L’observatoire",keys:"Qualité · Accessibilité · Satisfaction",
+    lead:"Mesurer ce que le produit change vraiment pour les utilisateurs, et la qualité du produit, pour décider de la suite.",
+    text:"Mesure de l’impact et de la qualité produit, déploiement auprès des utilisateurs, analyse des retours et suivi des jalons à valeur.",
     sections:[
+      {title:"Qualité produit",items:[
+        ["Accessibilité (RGAA)","Conformité intégrée dans les maquettes, les composants et les tests ; audit et déclaration d’accessibilité."],
+        ["Qualité des démarches","Observatoire de la qualité des démarches, « Dites-le-nous une fois »."],
+        ["Système de design de l’État (DSFR)","Cohérence et qualité des interfaces."],
+        ["Éco-conception (RGESN)","Référentiel général d’écoconception de services numériques."],
+        ["Mesures d’audience et de satisfaction","Statistiques de fréquentation, enquêtes, taux de recommandation."]]},
+      {title:"Déploiement utilisateur",items:[
+        ["Accompagner l’adoption","Accompagnement, formation et conduite du changement auprès des utilisateurs (chargé·e de déploiement)."]]},
       {title:"Indicateurs usuels (DINUM)",items:[
-        ["Adoption","Taux d’utilisateurs actifs."],
+        ["Usage et adoption","À préciser : le taux d’utilisateurs actifs ne suffit pas à prouver l’adoption."],
         ["Satisfaction","Net Promoter Score (NPS) : la part d’usagers prêts à recommander le service, moins celle des insatisfaits."],
         ["Efficacité","Temps moyen pour accomplir une tâche."],
         ["Sécurité","Nombre de vulnérabilités critiques."],
         ["Accessibilité","Pourcentage de conformité RGAA."]]},
       {title:"Jalons à valeur",items:[["Des moments où le produit débloque une valeur tangible","Par exemple : « Au 01/01/2027, 100 % des données seront accessibles »."]]}],
     cx:[["q2","Les indicateurs justifient les investissements en CMI."],["q1","Les retours utilisateurs alimentent les indicateurs."],["q3","Les mesures d’impact orientent les prochains besoins à instruire."],["all","Les indicateurs mesurent l’impact de chaque phase."]],
-    poster:["<b>Indicateurs DINUM :</b> adoption, satisfaction (taux de recommandation, NPS), efficacité, sécurité, accessibilité","<b>Retours utilisateurs</b> analysés","<b>Jalons à valeur :</b> « Au 01/01/2027, 100 % des données seront accessibles »"]}
+    poster:["<b>Qualité produit :</b> RGAA, qualité des démarches, DSFR, RGESN, audience et satisfaction","<b>Déploiement utilisateur :</b> accompagnement, formation","<b>Indicateurs :</b> usage et adoption, satisfaction, efficacité ; <b>jalons à valeur</b>"]}
 };
 const ORDER=["q1","q2","q3","q4","q5","q6","q7","q8"];
+/* Les stands de la halle du marché : acteurs aux liens différents */
+const STANDS={
+ a1:{stand:1,n:"",name:"Équipe produit",fn:"Métier + SNUM",short:"Équipe produit",place:"Stand de la halle",
+   lead:"L’équipe produit réunit le métier et le SNUM, y compris les référents, experts et facilitateurs métier. Les profils SNUM ont plus de liens avec le chantier et le réseau de transport, mais on garde la notion d’une seule équipe.",
+   cx:[["q2","Porte la vision et la feuille de route en comité produit."],["q3","Mène la recherche et la conception."],["q4","Construit le service."],["q5","Livre et met en production."],["q8","Suit les indicateurs et la qualité produit."]]},
+ a2:{stand:1,n:"",name:"Sponsor et DG métier",fn:"Mandat et arbitrages",short:"Sponsor et DG métier",place:"Stand de la halle",
+   lead:"Le sponsor produit et les directions générales métier garantissent le mandat, les moyens et les arbitrages stratégiques.",
+   cx:[["q2","Arbitre et décide dans le cadre des CMI."],["e2","Travaille avec la DSPN, par exemple via le CRN."]]},
+ a3:{stand:1,n:"",name:"Utilisateurs",fn:"Utilisateurs proches",short:"Utilisateurs",place:"Stand de la halle",
+   lead:"Les utilisateurs proches sont intégrés à la conception et répondent aux enquêtes.",
+   cx:[["q3","Sont intégrés à la conception : entretiens, ateliers, tests de prototypes."],["q8","Répondent aux enquêtes utilisateurs."]]},
+ a4:{stand:1,n:"",name:"Usagers",fn:"Utilisateurs éloignés",short:"Usagers",place:"Stand de la halle",
+   lead:"Les usagers, plus éloignés de l’équipe, nous disent ce que le service change pour eux.",
+   cx:[["q8","Répondent aux enquêtes utilisateurs."]]}
+};
+Object.assign(Q,STANDS);
+const STAND_IDS=Object.keys(STANDS);
 /* Territoires voisins, hors les murs (textes fournis par l'équipe) */
 const NEIGH_INTRO="Notre cité ne vit pas seule. Elle est reliée à d’autres territoires du service numérique du ministère.";
 const NEIGH_COMMON="Notre mode produit doit donc être un langage commun avec ces acteurs. Nous ne demandons pas à l’infrastructure de « fournir des serveurs », à l’atelier de « faire une maquette » ou à la stratégie de « valider un projet ». Nous construisons ensemble des trajectoires de valeur, avec des responsabilités partagées et des interfaces explicites.";
 const EXT={
  e1:{ext:1,n:"",name:"Atelier numérique",short:"Atelier numérique",place:"Le quartier de l’innovation",
    lead:"Il explore, protège l’expérimentation et développe des solutions innovantes qui peuvent ensuite être industrialisées ou intégrées dans nos produits.",
-   map:["Explore et protège","l’expérimentation ; ses solutions","peuvent rejoindre nos produits."],cx:[]},
- e2:{ext:1,n:"",name:"DSPN",full:"Département stratégie et pilotage numérique",short:"DSPN",place:"La boussole",
-   lead:"Notre observatoire et notre boussole : il porte les visions stratégiques, éclaire les orientations et nous aide à relier les produits aux ambitions du ministère.",
-   map:["Porte les visions stratégiques","et relie nos produits aux","ambitions du ministère."],cx:[]},
+   map:"Explore et protège l’expérimentation ; ses solutions peuvent rejoindre nos produits.",cx:[]},
  e3:{ext:1,n:"",name:"DPNC",full:"Département des politiques numériques culturelles",short:"DPNC",place:"Le diapason",
    lead:"Il donne le la des transformations à faire avec l’apport du numérique au sein du ministère de la Culture.",
-   map:["Donne le la des","transformations numériques","du ministère de la Culture."],cx:[]}
+   map:"Donne le la des transformations numériques du ministère.",cx:[]},
+ e2:{ext:1,n:"",name:"DSPN",full:"Département stratégie et pilotage numérique",short:"DSPN",place:"La boussole",
+   lead:"Notre observatoire et notre boussole : il porte les visions stratégiques, éclaire les orientations et nous aide à relier les produits aux ambitions du ministère.",
+   map:"Porte les visions stratégiques et relie nos produits aux ambitions du ministère.",
+   cx:[["q2","Éclaire les orientations et les décisions de gouvernance."],["q8","Partage les indicateurs et les ambitions du ministère."],["q1","Travaille avec les sponsors et l’écosystème, par exemple via le CRN."]]},
+ e4:{ext:1,n:"",name:"SDISA",short:"SDISA",place:"Les réseaux de la ville",
+   lead:"La sous-direction de l’infrastructure est notre réseau d’énergie, nos routes, nos réseaux et nos services essentiels. Sans elle, nos produits ne peuvent ni fonctionner ni se déployer de manière fiable.",
+   map:"Énergie, routes et réseaux : sans elle, rien ne se déploie.",
+   cx:[["q5","Fournit l’infrastructure et les environnements sur lesquels on déploie."]]},
+ e5:{ext:1,n:"",name:"CSIRT",full:"Équipe de réponse aux incidents de sécurité",short:"CSIRT",place:"La vigie",
+   lead:"Il alerte sur les failles de sécurité et aide à réagir aux incidents.",
+   map:"Alerte sur les failles de sécurité et aide à réagir.",
+   cx:[["q6","Alerte sur les failles et les incidents de sécurité."]]}
 };
 Object.assign(Q,EXT);
+const EXT_IDS=["e1","e3","e2","e4","e5"];
+const ALL_IDS=[...ORDER,...STAND_IDS,...EXT_IDS];
 
 const ROLES=[
-  {id:"pm",g:"team",name:"Product Manager",mission:"Piloter la trajectoire produit",contrib:"Stratégie, business case, mesure d’impact, coordination des parties prenantes",q:["q2","q8","q1"]},
-  {id:"po",g:"team",name:"Product Owner",abbr:"PO",mission:"Maximiser la valeur du produit",contrib:"Vision, roadmap, priorisation du backlog, arbitrages, indicateurs d’impact",q:["q1","q2","q3","q4","q8"]},
-  {id:"ppo",g:"team",name:"Proxy Product Owner",abbr:"Proxy PO",mission:"Relayer le PO auprès du métier, en s’appuyant sur des référents métier",contrib:"Collecte des besoins, préparation des user stories, arbitrages opérationnels",q:["q1","q3","q4"]},
-  {id:"ux",g:"team",name:"Designer UX/UI",abbr:"Designer",mission:"Concevoir une expérience utile et accessible",contrib:"Recherche utilisateur, parcours, maquettes, prototypes, tests d’usabilité",q:["q1","q3","q4","q6"]},
-  {id:"lead",g:"team",name:"Lead Tech",mission:"Garantir la cohérence technique, l’innovation et la qualité",contrib:"Pilote l’architecture technique et garantit la qualité du code. Anticipe les risques techniques, évalue la faisabilité et propose des solutions.",q:["q4","q5","q6"]},
-  {id:"dev",g:"team",name:"Développeur·se",abbr:"Dev",mission:"Construire le service",contrib:"Code, tests, revue, qualité, sécurité technique, documentation",q:["q4","q5","q6"]},
-  {id:"devops",g:"team",name:"DevOps",mission:"Fiabiliser la chaîne technique",contrib:"CI/CD, infrastructure, sécurité opérationnelle, supervision, reprise",q:["q5","q6","q7"]},
-  {id:"dep",g:"team",name:"Chargé·e de déploiement",abbr:"Déploiement",mission:"Faire adopter le service",contrib:"Accompagnement, formation, animation des référents, collecte des retours, supervision des mises en production",q:["q1","q5","q8"]},
-  {id:"da",g:"team",name:"Data analyst",abbr:"Data analyst",mission:"Analyser les données produites et utilisées par les métiers",contrib:"Spécifie les nouveaux traitements de données, développe les restitutions BI (dataviz)",q:["q8","q3"]},
-  {id:"de",g:"team",name:"Data ingénieur·e",abbr:"Data ingénieur",mission:"Produire les traitements de données nécessaires aux applications et aux restitutions",contrib:"Transforme la donnée puis alimente les bases de données centralisées de l’infrastructure, pour les applications et les data analysts",q:["q4","q7"]},
-  {id:"usa",g:"users",name:"Usagers",abbr:"Usagers",mission:"Valider l’utilité réelle et l’usage du service",contrib:"Usagers finaux et panel d’utilisateurs : participent au cadrage, aux entretiens, aux ateliers de co-conception, aux tests de prototypes et à la revue des incréments",q:["q1","q3","q4","q8"]},
-  {id:"ref",g:"users",name:"Référents métier",abbr:"Référents",mission:"Apporter la connaissance des processus et des règles",contrib:"Alimentent le Proxy PO en expertise métier et en contraintes réelles",q:["q1","q3"]},
-  {id:"spo",g:"users",name:"Sponsor",mission:"Garantir le mandat, les moyens et les arbitrages stratégiques",contrib:"Porte le produit en gouvernance et en CMI",q:["q2"]}
+  {id:"pm",g:"team",name:"Product Manager",mission:"Piloter la trajectoire produit",contrib:"Stratégie, business case, mesure d’impact, coordination des parties prenantes"},
+  {id:"po",g:"team",name:"Product Owner",abbr:"PO",mission:"Maximiser la valeur du produit",contrib:"Vision, roadmap, priorisation du backlog, arbitrages, indicateurs d’impact"},
+  {id:"ppo",g:"team",name:"Proxy Product Owner",abbr:"Proxy PO",mission:"Relayer le PO auprès du métier, en s’appuyant sur les référents métier",contrib:"Collecte des besoins, préparation des user stories, arbitrages opérationnels"},
+  {id:"ux",g:"team",name:"Designer UX/UI",abbr:"Designer",mission:"Concevoir une expérience utile et accessible",contrib:"Recherche utilisateur, parcours, maquettes, prototypes, tests d’usabilité"},
+  {id:"lead",g:"team",name:"Lead Tech",mission:"Garantir la cohérence technique, l’innovation et la qualité",contrib:"Pilote l’architecture technique et garantit la qualité du code. Anticipe les risques techniques, évalue la faisabilité et propose des solutions."},
+  {id:"dev",g:"team",name:"Développeur·se",abbr:"Dev",mission:"Construire le service",contrib:"Code, tests, revue, qualité, sécurité technique, documentation"},
+  {id:"devops",g:"team",name:"DevOps",mission:"Fiabiliser la chaîne technique",contrib:"CI/CD, infrastructure, mises en production et rollbacks, sécurité opérationnelle, supervision, reprise"},
+  {id:"dep",g:"team",name:"Chargé·e de déploiement",abbr:"Déploiement",mission:"Faire adopter le service par les utilisateurs",contrib:"Accompagnement, formation, conduite du changement, animation des référents, collecte des retours"},
+  {id:"da",g:"team",name:"Data analyst",abbr:"Data analyst",mission:"Analyser les données produites et utilisées par les métiers",contrib:"Spécifie les nouveaux traitements de données, développe les restitutions BI (dataviz)"},
+  {id:"de",g:"team",name:"Data ingénieur·e",abbr:"Data ingénieur",mission:"Produire les traitements de données nécessaires aux applications et aux restitutions",contrib:"Transforme la donnée puis alimente les bases de données centralisées de l’infrastructure, pour les applications et les data analysts"},
+  {id:"ref",g:"team",name:"Référents / experts / facilitateurs métier",abbr:"Référents métier",mission:"Apporter la connaissance des processus et des règles",contrib:"Membres de l’équipe produit côté métier ; alimentent le Proxy PO en expertise et en contraintes réelles"},
+  {id:"spo",g:"users",name:"Sponsor produit et DG métier",abbr:"Sponsor et DG",mission:"Garantir le mandat, les moyens et les arbitrages stratégiques",contrib:"Portent le produit en gouvernance et en CMI, en lien avec la DSPN"},
+  {id:"uti",g:"users",name:"Utilisateurs (proches)",abbr:"Utilisateurs",mission:"Contribuer à la conception du service",contrib:"Participent aux entretiens, aux ateliers de co-conception, aux tests de prototypes et aux enquêtes"},
+  {id:"usa",g:"users",name:"Usagers (utilisateurs éloignés)",abbr:"Usagers",mission:"Dire ce que le service change pour eux",contrib:"Répondent aux enquêtes utilisateurs"}
 ];
 
 /* Où intervient chaque rôle : répartition proposée, à valider (le cadre commun ne la précise pas).
@@ -524,11 +571,11 @@ const WHERE={
  po:{q4:["c","Porte et priorise le backlog, fixe l’objectif de chaque sprint, accepte les incréments"],
      q5:["c","Décide du contenu et du moment des mises en production"],
      q7:["c","Arbitre entre correctifs, incidents et évolutions : le run fait partie du produit"],
-     q8:["c","Suit les indicateurs d’impact pour décider des prochaines priorités"],
+     q8:["c","Suit les indicateurs d’impact et de qualité pour décider des prochaines priorités"],
      q2:["c","Construit la vision et la roadmap ; défend les priorités en comité produit"],
-     q3:["p","Porte-parole des usagers : choisit les problèmes à traiter et valide les hypothèses"],
-     q6:["p","Intègre sécurité, accessibilité et RGPD dans le backlog ; prépare l’homologation"],
-     q1:["p","Reste en lien direct avec les usagers et les référents"]},
+     q3:["p","Porte-parole des usagers : choisit les problèmes à traiter, priorise le MVP"],
+     q6:["p","Intègre sécurité et RGPD dans le backlog ; prépare l’homologation"],
+     q1:["p","Reste en lien direct avec les utilisateurs et les référents"]},
  ppo:{q3:["c","Collecte les besoins auprès des référents métier, rédige les user stories"],
       q4:["c","Raffine le backlog avec l’équipe, recette les fonctionnalités, tranche les arbitrages opérationnels"],
       q1:["c","Anime le réseau des référents métier"],
@@ -536,31 +583,30 @@ const WHERE={
       q7:["p","Remonte et qualifie les demandes du support métier"],
       q8:["p","Fait remonter les retours du terrain"]},
  ux:{q3:["c","Recherche utilisateur, parcours, maquettes et prototypes"],
-     q1:["c","Entretiens, tests d’usabilité et ateliers avec les usagers"],
+     q1:["c","Entretiens, tests d’usabilité et ateliers avec les utilisateurs"],
      q4:["c","Travaille dans les sprints : maquettes prêtes pour les user stories, revue des incréments"],
-     q5:["p","Recette des parcours et des évolutions avant mise en production"],
-     q6:["p","Accessibilité (RGAA) intégrée dès les maquettes"],
-     q8:["p","Mesure le taux de réussite des parcours et la satisfaction"]},
- lead:{q4:["c","Architecture, qualité du code, revues, choix techniques"],
+     q8:["c","Accessibilité (RGAA), DSFR et qualité des parcours, mesurées avec les utilisateurs"],
+     q5:["p","Recette des parcours et des évolutions avant mise en production"]},
+ lead:{q4:["c","Architecture logicielle, qualité du code, stratégie de test, revues, choix techniques"],
        q5:["c","Conçoit la chaîne d’intégration et de livraison avec le DevOps"],
-       q6:["c","Sécurité dès la conception, analyse des risques techniques, préparation de l’homologation"],
-       q3:["p","Évalue la faisabilité technique des solutions envisagées"],
-       q7:["p","Diagnostique les incidents complexes, conçoit l’observabilité"],
+       q6:["c","Sécurité et architecture dès la conception, analyse des risques techniques, homologation"],
+       q3:["p","Conception technique : contraintes, systèmes existants, faisabilité"],
+       q7:["p","Diagnostique les incidents complexes, conçoit l’observabilité et la maintenabilité"],
        q2:["p","Chiffre les incréments et identifie les risques pour la feuille de route"]},
  dev:{q4:["c","Code, tests, revues, documentation"],
       q5:["c","Fait passer chaque évolution par le dépôt, les tests et le pipeline"],
-      q6:["p","Sécurité technique, gestion des secrets, composants accessibles"],
-      q7:["p","Corrige les anomalies et incidents remontés en production"]},
- devops:{q5:["c","Pipeline CI/CD, environnements, hébergement cloud"],
-         q7:["c","Supervision, alertes, logs, plan de reprise"],
+      q7:["p","Corrige les anomalies et incidents remontés en production, maintient le code"],
+      q6:["p","Sécurité technique, gestion des secrets"],
+      q8:["p","Composants accessibles et conformes au DSFR"]},
+ devops:{q5:["c","Pipeline CI/CD, environnements, mises en production et rollbacks, Green IT et FinOps"],
+         q7:["c","Exploitation, supervision, alertes, logs, plan de reprise"],
          q6:["c","Sécurité opérationnelle, accès, journalisation, sauvegardes"],
          q4:["p","Outille l’équipe et participe aux rituels"],
          q8:["p","Fournit les métriques techniques"]},
- dep:{q5:["c","Supervise les mises en production et les rollbacks"],
-      q1:["c","Accompagne et forme les usagers, anime les référents"],
-      q8:["c","Suit l’adoption du service"],
+ dep:{q8:["c","Déploiement auprès des utilisateurs : accompagnement, formation, suivi de l’adoption"],
+      q1:["c","Accompagne les utilisateurs, anime les référents, recueille les retours"],
       q7:["p","Premier niveau de support utilisateurs et documentation"],
-      q4:["p","Présente les démonstrations publiques et recueille les retours"]},
+      q4:["p","Présente les démonstrations et recueille les retours"]},
  da:{q8:["c","Développe les restitutions BI et les tableaux de bord qui donnent à voir les indicateurs d’impact"],
      q3:["c","Analyse les données produites et utilisées par les métiers pour objectiver le besoin"],
      q4:["p","Spécifie les nouveaux traitements de données avec l’équipe"],
@@ -571,17 +617,18 @@ const WHERE={
      q5:["p","Intègre et déploie les traitements de données dans la chaîne de livraison"],
      q8:["p","Met à disposition les données dont les data analysts ont besoin pour les restitutions"],
      q6:["p","Applique la minimisation et la sécurité des données (RGPD)"]},
- usa:{q1:["c","Expriment leurs usages, leurs difficultés et leurs retours ; le panel représente la diversité des usagers"],
-      q3:["c","Participent aux entretiens, ateliers de co-conception et tests de prototypes"],
-      q4:["p","Assistent aux sprint reviews et démonstrations"],
-      q8:["p","Répondent aux enquêtes de satisfaction"]},
- ref:{q1:["c","Relais du métier dans l’écosystème"],
+ ref:{q1:["c","Membres de l’équipe produit côté métier"],
       q3:["c","Apportent la connaissance des processus et des règles"],
       q4:["p","Précisent les règles métier pendant le raffinage et la recette"],
-      q7:["p","Relaient les remontées des utilisateurs de leur périmètre"]},
+      q8:["p","Facilitent le déploiement auprès des utilisateurs et relaient leurs retours"]},
  spo:{q2:["c","Donne le mandat et les moyens, tranche les arbitrages stratégiques au CMI"],
-      q8:["p","S’appuie sur les indicateurs pour décider du réinvestissement"],
-      q1:["p","Porte le produit auprès de l’écosystème"]}
+      e2:["p","Travaille avec la DSPN, par exemple via le CRN"],
+      q1:["p","Porte le produit auprès de l’écosystème"]},
+ uti:{q3:["c","Sont intégrés à la conception : entretiens, ateliers, tests de prototypes"],
+      q8:["c","Répondent aux enquêtes utilisateurs"],
+      q1:["p","Font partie de l’écosystème du produit"]},
+ usa:{q8:["c","Répondent aux enquêtes utilisateurs"],
+      q1:["p","Font partie de l’écosystème du produit"]}
 };
 
 /* ---------- géométrie ---------- */
@@ -592,27 +639,33 @@ const WALL={x:40,y:60,w:1160,h:870};
 const X0=WALL.x,Y0=WALL.y,X1=WALL.x+WALL.w,Y1=WALL.y+WALL.h;
 const oell=a=>{const r=a*Math.PI/180;return[CX+ORX*Math.cos(r),CY+ORY*Math.sin(r)]};
 const arc=(a1,a2,n=10)=>Array.from({length:n+1},(_,i)=>oell(a1+(a2-a1)*i/n));
-const BASE={
-  q3:[[62,84],[604,84],[604,284],[62,284]],
-  q4:[[636,84],[1178,84],[1178,284],[636,284]],
-  q2:[[62,312],[410,312],[410,652],[62,652]],
-  q5:[[830,312],[1178,312],[1178,652],[830,652]],
-  q8:[[62,724],[604,724],[604,908],[62,908]],
-  q7:[[636,724],[1178,724],[1178,908],[636,908]]
+const BASE={ // sens des aiguilles d'une montre : 2 en haut à gauche, puis 3, 4, 5, 7, 8
+  q2:[[62,84],[604,84],[604,284],[62,284]],
+  q3:[[636,84],[1178,84],[1178,284],[636,284]],
+  q8:[[62,312],[410,312],[410,652],[62,652]],
+  q4:[[830,312],[1178,312],[1178,652],[830,652]],
+  q7:[[62,724],[604,724],[604,908],[62,908]],
+  q5:[[636,724],[1178,724],[1178,908],[636,908]]
 };
 const LOOP={x0:425,y0:298,x1:815,y1:712,r:70};
 const LOOPD=`M425 482V368Q425 298 495 298H745Q815 298 815 368V642Q815 712 745 712H495Q425 712 425 642Z`;
-const STP={q2:[425,482],q3:[520,298],q4:[720,298],q5:[815,482],q7:[720,712],q8:[520,712]};
-const POS={ // a : station sur la ligne ; lab : étiquette ; lm : monument
-  q2:{a:180,verb:"Décider",   lab:[86,358], lm:[236,566]},
-  q3:{a:235,verb:"Comprendre",lab:[98,128], lm:[492,184]},
-  q4:{a:305,verb:"Construire",lab:[670,128],lm:[1082,184]},
-  q5:{a:0,  verb:"Livrer",    lab:[860,358],lm:[1012,566]},
-  q7:{a:55, verb:"Exploiter", lab:[670,770],lm:[1082,816]},
-  q8:{a:125,verb:"Mesurer",   lab:[98,770], lm:[492,816]}
+const STP={q2:[520,298],q3:[720,298],q4:[815,482],q5:[720,712],q7:[520,712],q8:[425,482]};
+const POS={ // verb : arrêt du tram ; lab : étiquette ; lm : monument ; wide : bloc en largeur (étiquette à côté du monument)
+  q2:{verb:"Décider",   lab:[98,124], lm:[512,190],wide:1,right:604},
+  q3:{verb:"Comprendre",lab:[670,124],lm:[1100,190],wide:1,right:1178},
+  q8:{verb:"Mesurer",   lab:[86,354], lm:[236,572],right:410},
+  q4:{verb:"Construire",lab:[860,354],lm:[1004,572],right:1178},
+  q7:{verb:"Exploiter", lab:[98,766], lm:[512,820],wide:1,right:604},
+  q5:{verb:"Livrer",    lab:[670,766],lm:[1100,820],wide:1,right:1178}
 };
-const LM_DY={q1:0,q3:2,q4:-18,q5:-2,q7:-20,q8:-11};
-const TOWERS=[{t:"RGAA",x:250,y:60},{t:"SSI",x:990,y:60},{t:"Souveraineté",x:250,y:930},{t:"RGPD",x:990,y:930}];
+/* étiquette d'un quartier : petit nom en grand (sur 1 ou 2 lignes), fonction en italique, mots-clés */
+function wrapText(t,max){const W=t.split(" "),L=[""];W.forEach(w=>{const c=(L[L.length-1]+" "+w).trim();if(c.length>max&&L[L.length-1])L.push(w);else L[L.length-1]=c});return L}
+function labelLayout(id){const o=POS[id],q=Q[id],x=o.lab[0]+48,avail=(o.wide?o.lm[0]-66:o.right-18)-x;
+  const name=wrapText(q.name,Math.floor(avail/14.2)),fn=wrapText(q.fn,Math.floor(avail/7.6)),keys=wrapText(q.keys,Math.floor(avail/7.1));
+  const h=name.length*30+fn.length*20+keys.length*18+8;return{name,fn,keys,avail,h}}
+const DJ={x0:CX-150,x1:CX+150,y0:Y1-50,y1:Y1+62}; // le donjon
+const STANDBOX={a1:{x:512,y:340,hw:72,hh:20},a2:{x:728,y:340,hw:80,hh:20},a3:{x:512,y:626,hw:72,hh:20},a4:{x:728,y:626,hw:72,hh:20}};
+const TOWERS=[{t:"Architecture",x:250,y:60},{t:"SSI",x:990,y:60},{t:"Souveraineté",x:250,y:930},{t:"RGPD",x:990,y:930}];
 const ell=a=>({x:CX+RX*Math.cos(a*Math.PI/180),y:CY+RY*Math.sin(a*Math.PI/180)});
 const NS="http://www.w3.org/2000/svg";
 function S(tag,attrs,parent,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
@@ -645,6 +698,15 @@ const GLYPH_EXT={
    <path class="gl" d="M-12 -52V-6A12 12 0 0 0 12 -6V-52"/>
    <path class="gl" d="M0 6V34M-10 34H10"/>
    <path class="ga" d="M-26 -40A28 28 0 0 0 -26 -6M26 -40A28 28 0 0 1 26 -6M-38 -48A42 42 0 0 0 -38 2M38 -48A42 42 0 0 1 38 2"/>`
+,
+ e4:`<ellipse class="gd" cx="0" cy="38" rx="42" ry="7"/>
+   <path class="gl" d="M-22 38L0 -48L22 38M-14 6H14M-18 22H18M-8 -18H8M-14 6L18 22M14 6L-18 22"/>
+   <path class="gl" d="M-34 -30H34M-28 -30V-22M28 -30V-22"/>
+   <path class="ga" d="M-6 -66L-14 -52H0L-8 -38"/>`,
+ e5:`<ellipse class="gd" cx="0" cy="38" rx="40" ry="7"/>
+   <path class="gl" d="M-24 22V-6A24 24 0 0 1 24 -6V22Z"/><path class="gl" d="M-32 22H32M-8 30H8"/>
+   <path class="ga" d="M0 -12V6M0 12V14"/>
+   <path class="ga" d="M-38 -24A44 44 0 0 1 -26 -44M38 -24A44 44 0 0 0 26 -44M-46 -16A56 56 0 0 1 -34 -54M46 -16A56 56 0 0 0 34 -54"/>`
 };
 const GLYPH={
  q1:`<ellipse class="gd" cx="0" cy="36" rx="58" ry="8"/>
@@ -681,13 +743,13 @@ const GLYPH={
    <path class="ga" d="M-38 9H-28V17H-38ZM-20 9H-10V17H-20ZM-2 9H8V17H-2ZM16 9H26V17H16Z"/>
    <circle class="gl" cx="-30" cy="30" r="3.5"/><circle class="gl" cx="30" cy="30" r="3.5"/>
    <path class="gl" d="M-58 36H58"/>`,
- q7:`<ellipse class="gd" cx="0" cy="36" rx="50" ry="8"/>
-   <path class="gl" d="M-9 36L-6 -14H6L9 36"/>
-   <path class="gl" d="M-32 -14L-24 -42H24L32 -14Z"/>
-   <path class="ga" d="M-25 -36H25L28 -22H-28Z"/><path class="ga" d="M-9 -36L-10 -22M9 -36L10 -22"/>
-   <path class="gl" d="M0 -42V-56"/><circle class="ga" cx="0" cy="-59" r="3.5"/>
-   <path class="ga" d="M-16 -62A22 22 0 0 1 -8 -68M16 -62A22 22 0 0 0 8 -68"/>
-   <path class="gl" d="M-40 36H40"/>`,
+ q7:`<ellipse class="gd" cx="0" cy="36" rx="60" ry="8"/>
+   <path class="gl" d="M-52 36V-6L-30 -24V-6L-8 -24V-6L14 -24V-6L36 -24V36"/>
+   <path class="gl" d="M36 36V-44H50V36"/>
+   <path class="ga" d="M43 -52Q36 -60 44 -66Q52 -72 46 -80"/>
+   <path class="ga" d="M-42 6H-26V18H-42ZM-18 6H-2V18H-18ZM6 6H22V18H6Z"/>
+   <circle class="ga" cx="-14" cy="30" r="0.5"/>
+   <path class="gl" d="M-60 36H60"/>`,
  q8:`<ellipse class="gd" cx="0" cy="36" rx="56" ry="8"/>
    <path class="gl" d="M-44 36V-4H44V36M-48 -4H48"/>
    <path class="gl" d="M-34 -4A34 34 0 0 1 34 -4"/>
@@ -710,9 +772,9 @@ function roundPath(P,r){let d="";const n=P.length;
 function buildMap(svg,interactive){
   if(interactive&&ISO)return buildIso(svg);
   const p=interactive?"m":"p";
-  svg.innerHTML="";svg.setAttribute("viewBox",interactive&&WIDE?"0 0 1670 990":"0 0 1240 1262");
+  svg.innerHTML="";svg.setAttribute("viewBox",interactive&&WIDE?"0 0 1670 1006":"0 0 1240 1262");
   const defs=S("defs",{},svg);
-  ["q1","q2","q3","q4","q5","q6","q7","q8"].forEach(id=>{const m=S("marker",{id:p+"-ar-"+id,viewBox:"0 0 10 10",refX:7,refY:5,markerWidth:5,markerHeight:5,orient:"auto-start-reverse"},defs);
+  ["q1","q2","q3","q4","q5","q6","q7","q8","a1","a2","a3","a4"].forEach(id=>{const m=S("marker",{id:p+"-ar-"+id,viewBox:"0 0 10 10",refX:7,refY:5,markerWidth:5,markerHeight:5,orient:"auto-start-reverse"},defs);
     S("path",{d:"M0 0L10 5L0 10z",style:`fill:var(--${id})`},m)});
   const cp=S("clipPath",{id:p+"-city"},defs);S("rect",{x:X0,y:Y0,width:WALL.w,height:WALL.h,rx:0},cp);
   const tree=(g,x,y,r=7)=>{S("circle",{cx:x,cy:y,r,fill:"var(--tree)"},g);S("circle",{cx:x-r*.3,cy:y-r*.3,r:r*.4,fill:"var(--park)",opacity:.55},g)};
@@ -741,8 +803,8 @@ function buildMap(svg,interactive){
   Object.keys(BASE).forEach(id=>{const B=BASE[id],g=S("g",{class:"qd","data-q":id},city);groups[id]=g;
     S("path",{class:"terr",d:roundPath(B,2),fill:tint(id,7),stroke:"none","stroke-width":0,style:`--qc:var(--${id})`},g);
     const xs=B.map(p=>p[0]),ys=B.map(p=>p[1]),o=POS[id];
-    const lw=Math.max(Q[id].l1.length*15.6,Q[id].l2.length*11.6,Q[id].keys.length*8.2)+60;
-    const blocked=(x,y,w,h)=>{if(x+w>o.lab[0]-8&&x<o.lab[0]+lw&&y+h>o.lab[1]-28&&y<o.lab[1]+98)return true;
+    const LL=labelLayout(id),lw=48+Math.max(...LL.name.map(t=>t.length*14.2),...LL.fn.map(t=>t.length*7.6),...LL.keys.map(t=>t.length*7.1))+16;
+    const blocked=(x,y,w,h)=>{if(x+w>o.lab[0]-8&&x<o.lab[0]+lw&&y+h>o.lab[1]-30&&y<o.lab[1]-18+LL.h+10)return true;
       const dx=Math.max(o.lm[0]-x-w,0,x-o.lm[0]),dy=Math.max(o.lm[1]-y-h,0,y-o.lm[1]);return Math.hypot(dx,dy)<58};
     const leaves=[];
     const clean=(x,y,w,h)=>[[x-3,y-3],[x+w+3,y-3],[x-3,y+h+3],[x+w+3,y+h+3]].every(([u,v])=>inPoly(u,v,B))&&!blocked(x,y,w,h);
@@ -785,61 +847,72 @@ function buildMap(svg,interactive){
     S("circle",{cx:x,cy:y,r:11,fill:"var(--tram)"},tram);
     S("path",{d:"M-3 -5L3 0L-3 5",fill:"none",stroke:"var(--paper)","stroke-width":2.6,"stroke-linecap":"round","stroke-linejoin":"round",transform:`translate(${x} ${y}) rotate(${t})`},tram)});
 
-  // hors les murs : territoires voisins, sous la ville, reliés par une route et une porte du rempart
-  {const wide=interactive&&WIDE,gap=24,nw=wide?374:(WALL.w-2*gap)/3,nh=wide?(WALL.h-2*gap)/3:196,lay=S("g",{},svg);
-   const NX0=wide?X1+72:X0,NY0=wide?Y0:1046;
-   S("text",wide?{x:NX0,y:Y0-24,"font-size":14,"font-weight":700,"letter-spacing":"1.2",fill:"var(--muted)"}:{x:X0,y:996,"font-size":14,"font-weight":700,"letter-spacing":"1.2",fill:"var(--muted)"},lay,"HORS LES MURS");
-   ["e1","e2","e3"].forEach((id,i)=>{const q=Q[id],x=wide?NX0:X0+i*(nw+gap),ny=wide?NY0+i*(nh+gap):NY0,cx=x+nw/2,cy=ny+nh/2,g=S("g",{class:"qd ext","data-q":id},svg);
-     const road=wide?`M${X1} ${cy}H${x}`:`M${cx} ${Y1}V${ny}`,dash=wide?`M${X1+8} ${cy}H${x}`:`M${cx} ${Y1+8}V${ny}`;
-     S("path",{d:road,stroke:"var(--street)","stroke-width":24,fill:"none"},g);
+  // hors les murs : territoires voisins, reliés à la ville par une route et une porte du rempart
+  {const wide=interactive&&WIDE,n=EXT_IDS.length,gap=wide?14:16,nw=wide?374:(WALL.w-(n-1)*gap)/n,nh=wide?(WALL.h-(n-1)*gap)/n:200,lay=S("g",{},svg);
+   const NX0=wide?X1+72:X0,NY0=wide?Y0:1040;
+   EXT_IDS.forEach((id,i)=>{const q=Q[id],x=wide?NX0:X0+i*(nw+gap),ny=wide?NY0+i*(nh+gap):NY0,cx=x+nw/2,cy=ny+nh/2,g=S("g",{class:"qd ext","data-q":id},svg);
+     const top=(!wide&&Math.abs(cx-CX)<70)?DJ.y1:Y1;
+     const road=wide?`M${X1} ${cy}H${x}`:`M${cx} ${top}V${ny}`,dash=wide?`M${X1+10} ${cy}H${x}`:`M${cx} ${top+8}V${ny}`;
+     S("path",{d:road,stroke:"var(--street)","stroke-width":22,fill:"none"},g);
      S("path",{d:dash,stroke:"var(--bd-3)","stroke-width":2,"stroke-dasharray":"8 7",fill:"none"},g);
-     S("rect",wide?{x:X1-9,y:cy-16,width:18,height:32,fill:"var(--paper)"}:{x:cx-16,y:Y1-9,width:32,height:18,fill:"var(--paper)"},g);
+     if(top===Y1)S("rect",wide?{x:X1-12,y:cy-15,width:24,height:30,fill:"var(--paper)"}:{x:cx-15,y:Y1-12,width:30,height:24,fill:"var(--paper)"},g);
      S("rect",{class:"terr",x,y:ny,width:nw,height:nh,fill:tint(id,9),style:`--qc:var(--${id})`},g);
      S("rect",wide?{x,y:ny,width:6,height:nh,fill:`var(--${id})`}:{x,y:ny,width:nw,height:6,fill:`var(--${id})`},g);
-     landmark(id,S("g",{transform:`translate(${x+nw-62} ${ny+72})`},g),86);
-     S("text",{x:x+22,y:ny+44,"font-size":q.name.length>12?24:26,"font-weight":700,fill:"var(--ink)"},g,q.name);
-     let yy=ny+44;
-     if(q.full){const w=q.full.split(" "),L=[""];w.forEach(t=>{if((L[L.length-1]+" "+t).trim().length>26)L.push(t);else L[L.length-1]=(L[L.length-1]+" "+t).trim()});
-       L.forEach((t,k)=>S("text",{x:x+22,y:ny+68+k*18,"font-size":14,fill:"var(--ink-2)"},g,t));yy=ny+68+(L.length-1)*18}
-     S("text",{x:x+22,y:Math.max(yy+30,ny+102),"font-size":18,class:"ital","font-style":"italic",fill:`var(--${id})`},g,q.place);
-     q.map.forEach((t,k)=>S("text",{x:x+22,y:Math.max(yy+30,ny+102)+26+k*20,"font-size":15,fill:"var(--ink-2)"},g,t));
-   });}
+     const pad=wide?24:18,ic=wide?70:54,tw=nw-pad-ic-8;
+     landmark(id,S("g",{transform:`translate(${x+nw-ic/2-8} ${ny+(wide?nh/2:46)})`},g),ic);
+     const nameL=wrapText(q.name,Math.max(6,Math.floor(tw/12.4)));let y=ny+(wide?38:40);
+     nameL.forEach(t=>{S("text",{x:x+pad,y,"font-size":22,"font-weight":700,fill:"var(--ink)"},g,t);y+=24});
+     if(q.full&&!wide){wrapText(q.full,Math.floor(tw/6.6)).forEach(t=>{S("text",{x:x+pad,y:y-4,"font-size":12.5,fill:"var(--ink-2)"},g,t);y+=16});}
+     y+=wide?2:10;
+     S("text",{x:x+pad,y,"font-size":16,class:"ital","font-style":"italic",fill:`var(--${id})`},g,q.place);y+=20;
+     wrapText(q.map,Math.floor((wide?nw-pad-ic-8:nw-2*pad)/6.9)).forEach(t=>{S("text",{x:x+pad,y,"font-size":13.5,fill:"var(--ink-2)"},g,t);y+=17});
+   });
+   const lt=S("g",{},svg),lx=wide?NX0:X0,ly=wide?Y0-24:NY0-14;
+   S("rect",{x:lx-4,y:ly-14,width:132,height:20,fill:"var(--page)"},lt);
+   S("text",{x:lx,y:ly,"font-size":14,"font-weight":700,"letter-spacing":"1.2",fill:"var(--muted)"},lt,"HORS LES MURS");}
 
-  // remparts (quartier 6)
+  // remparts (quartier 6) : épais, crénelés, avec un donjon en bas au milieu
   const wall=S("g",{class:"qd wall","data-q":"q6"},svg);
-  S("rect",{class:"qshape",x:X0,y:Y0,width:WALL.w,height:WALL.h,rx:0,fill:"none",stroke:"var(--q6)","stroke-width":6},wall);
-  S("rect",{x:X0-9,y:Y0-9,width:WALL.w+18,height:WALL.h+18,rx:0,fill:"none",stroke:"var(--q6)","stroke-width":6,"stroke-dasharray":"18 10"},wall);
-  TOWERS.forEach(t=>{const w=t.t.length*10.5+34;
-    S("rect",{x:t.x-w/2,y:t.y-17,width:w,height:34,rx:0,fill:"var(--q6)"},wall);
+  S("rect",{x:X0-7,y:Y0-7,width:WALL.w+14,height:WALL.h+14,fill:"none",stroke:"var(--q6)","stroke-width":14,opacity:.28},wall);
+  S("rect",{class:"qshape",x:X0,y:Y0,width:WALL.w,height:WALL.h,rx:0,fill:"none",stroke:"var(--q6)","stroke-width":9},wall);
+  S("rect",{x:X0-15,y:Y0-15,width:WALL.w+30,height:WALL.h+30,rx:0,fill:"none",stroke:"var(--q6)","stroke-width":9,"stroke-dasharray":"16 9"},wall);
+  TOWERS.forEach(t=>{const w=t.t.length*10.2+36;
+    S("rect",{x:t.x-w/2,y:t.y-19,width:w,height:38,rx:0,fill:"var(--q6)"},wall);
     S("text",{x:t.x,y:t.y+6,"text-anchor":"middle","font-size":17,"font-weight":700,fill:"var(--on-q)"},wall,t.t)});
-  S("rect",{x:CX-210,y:Y0-22,width:420,height:44,rx:0,fill:"var(--paper)",stroke:"var(--q6)","stroke-width":2},wall);
-  S("rect",{x:CX-198,y:Y0-14,width:28,height:28,rx:2,fill:"var(--q6)"},wall);
-  S("text",{x:CX-184,y:Y0+6,"text-anchor":"middle","font-size":16,"font-weight":700,fill:"var(--on-q)"},wall,"6");
-  S("text",{x:CX-162,y:Y0+7,"font-size":20,"font-weight":700,fill:"var(--ink)"},wall,"Sécurité & conformité");
-  S("text",{x:CX+58,y:Y0+7,"font-size":16,"font-style":"italic",class:"ital",fill:"var(--ink-2)"},wall,"· les remparts");
+  {const g=S("g",{class:"qd wall","data-q":"q6","data-nokb":"1"},svg),x0=DJ.x0,x1=DJ.x1,y0=DJ.y0,y1=DJ.y1;
+   let d=`M${x0} ${y1}V${y0+14}`;for(let x=x0;x<x1;x+=24){d+=`H${x}V${y0}H${Math.min(x+12,x1)}V${y0+14}`}d+=`H${x1}V${y1}Z`;
+   S("path",{d,fill:"var(--paper)",stroke:"var(--q6)","stroke-width":4,"stroke-linejoin":"miter"},g);
+   S("path",{d:`M${x1-40} ${y1}V${y1-20}A12 12 0 0 1 ${x1-16} ${y1-20}V${y1}`,fill:"var(--q6)"},g);
+   S("rect",{x:x0+18,y:y0+28,width:32,height:32,rx:2,fill:"var(--q6)"},g);
+   S("text",{x:x0+34,y:y0+50,"text-anchor":"middle","font-size":18,"font-weight":700,fill:"var(--on-q)"},g,"6");
+   S("text",{x:x0+60,y:y0+51,"font-size":24,"font-weight":700,fill:"var(--ink)"},g,Q.q6.name);
+   S("text",{x:x0+60,y:y0+73,"font-size":16,class:"ital","font-style":"italic",fill:"var(--q6)"},g,Q.q6.fn);}
 
-  // centre-ville : la halle du marché, Acteurs & écosystème
+  // centre-ville : la halle du marché (quartier 1) et ses quatre stands
   {const C=CENTER,qc=Q[C],gov=S("g",{class:"qd","data-q":C},svg);
   S("circle",{cx:CX,cy:CY,r:GOV+8,fill:"var(--street)"},gov);
   S("circle",{class:"qshape terr",cx:CX,cy:CY,r:GOV,fill:"var(--paper)",stroke:`var(--${C})`,"stroke-width":2,style:`--qc:var(--${C})`},gov);
-  landmark(C,S("g",{transform:`translate(${CX} ${CY-52})`},gov),84);
-  S("rect",{x:CX-78,y:CY-9,width:28,height:28,rx:2,fill:`var(--${C})`},gov);
-  S("text",{x:CX-64,y:CY+11,"text-anchor":"middle","font-size":15,"font-weight":700,fill:"var(--on-q)"},gov,qc.n);
-  S("text",{x:CX-42,y:CY+14,"font-size":26,"font-weight":700,fill:"var(--ink)"},gov,qc.l1);
-  S("text",{x:CX,y:CY+37,"text-anchor":"middle","font-size":17.5,"font-weight":600,fill:"var(--ink)"},gov,qc.l2);
-  S("text",{x:CX,y:CY+60,"text-anchor":"middle","font-size":17,"font-style":"italic",class:"ital",fill:`var(--${C})`},gov,qc.place);
-  S("text",{x:CX,y:CY+80,"text-anchor":"middle","font-size":12.5,fill:"var(--ink-2)"},gov,qc.keys);}
+  landmark(C,S("g",{transform:`translate(${CX} ${CY-52})`},gov),80);
+  S("rect",{x:CX-84,y:CY-7,width:28,height:28,rx:2,fill:`var(--${C})`},gov);
+  S("text",{x:CX-70,y:CY+13,"text-anchor":"middle","font-size":15,"font-weight":700,fill:"var(--on-q)"},gov,qc.n);
+  S("text",{x:CX-48,y:CY+15,"font-size":23,"font-weight":700,fill:"var(--ink)"},gov,"La halle");
+  S("text",{x:CX,y:CY+42,"text-anchor":"middle","font-size":23,"font-weight":700,fill:"var(--ink)"},gov,"du marché");
+  S("text",{x:CX,y:CY+66,"text-anchor":"middle","font-size":16,"font-style":"italic",class:"ital",fill:`var(--${C})`},gov,qc.fn);}
+  Object.entries(STANDBOX).forEach(([id,b])=>{const q=Q[id],g=S("g",{class:"qd stand","data-q":id},svg),x=b.x-b.hw,y=b.y-b.hh;
+    S("rect",{class:"terr",x,y,width:2*b.hw,height:2*b.hh,fill:"var(--paper)",stroke:"var(--q1)","stroke-width":2,style:"--qc:var(--q1)"},g);
+    for(let k=0;k<2*b.hw;k+=14)S("rect",{x:x+k,y,width:7,height:6,fill:"var(--q1)"},g);
+    S("text",{x:b.x,y:b.y+3,"text-anchor":"middle","font-size":13,"font-weight":700,fill:"var(--ink)"},g,q.name);
+    S("text",{x:b.x,y:b.y+18,"text-anchor":"middle","font-size":11.5,class:"ital","font-style":"italic",fill:"var(--q1)"},g,q.fn)});
 
-  // monuments et noms de quartiers
-  Object.entries(POS).forEach(([id,o])=>{const g=S("g",{class:"qd","data-q":id,"data-nokb":"1"},svg),q=Q[id],[x,y]=o.lab,[lx,ly]=o.lm;
-    landmark(id,S("g",{transform:`translate(${lx} ${ly})`},g),104);
+  // monuments et noms de quartiers : petit nom en grand, fonction en italique
+  Object.entries(POS).forEach(([id,o])=>{const g=S("g",{class:"qd","data-q":id,"data-nokb":"1"},svg),q=Q[id],[x,y]=o.lab,[lx,ly]=o.lm,L=labelLayout(id);
+    landmark(id,S("g",{transform:`translate(${lx} ${ly})`},g),o.wide?100:104);
     S("rect",{x:x,y:y-18,width:36,height:36,rx:2,fill:`var(--${id})`},g);
     S("text",{x:x+18,y:y+7,"text-anchor":"middle","font-size":20,"font-weight":700,fill:"var(--on-q)"},g,q.n);
-    S("text",{x:x+48,y:y+9,"font-size":28,"font-weight":700,fill:"var(--ink)"},g,q.l1);
-    S("text",{x:x+48,y:y+36,"font-size":(q.l2.length>14?19:21),"font-weight":600,fill:"var(--ink)"},g,q.l2);
-    const dy=q.l2?0:-26;
-    S("text",{x:x+48,y:y+64+dy,"font-size":19,"font-style":"italic",class:"ital",fill:`var(--${id})`},g,q.place);
-    S("text",{x:x+48,y:y+89+dy,"font-size":15.5,fill:"var(--ink-2)"},g,q.keys);
+    let yy=y+9;
+    L.name.forEach(t=>{S("text",{x:x+48,y:yy,"font-size":27,"font-weight":700,fill:"var(--ink)"},g,t);yy+=30});
+    yy-=6;L.fn.forEach(t=>{S("text",{x:x+48,y:yy,"font-size":17,"font-style":"italic",class:"ital",fill:`var(--${id})`},g,t);yy+=20});
+    yy+=4;L.keys.forEach(t=>{S("text",{x:x+48,y:yy,"font-size":14,fill:"var(--ink-2)"},g,t);yy+=18});
   });
 
   // stations
@@ -992,7 +1065,7 @@ function edge(a,tx,ty){const dx=tx-a.x,dy=ty-a.y,d=Math.hypot(dx,dy)||1;
   return{x:a.x+dx/d*a.r,y:a.y+dy/d*a.r}}
 /* Flèches : ce que le quartier sélectionné alimente, d'arrêt à arrêt.
    Ligne droite si elle ne touche rien, légère courbe vers le parc sinon, contournement du cercle central si besoin. */
-function stBox(id){const[x,y]=STP[id],hw=POS[id].verb.length*4.6+20;return{x,y,hw:hw+3,hh:17}}
+function stBox(id){if(STANDBOX[id]){const b=STANDBOX[id];return{x:b.x,y:b.y,hw:b.hw+3,hh:b.hh+3}}const[x,y]=STP[id],hw=POS[id].verb.length*4.6+20;return{x,y,hw:hw+3,hh:17}}
 function arrowPath(src,dst){
   if(dst==="q6"||src==="q6"){const st=src==="q6"?dst:src,b=stBox(st),c=[[X1,b.y],[X0,b.y],[b.x,Y0],[b.x,Y1]].sort((p,q)=>Math.hypot(p[0]-b.x,p[1]-b.y)-Math.hypot(q[0]-b.x,q[1]-b.y))[0];
     const p0=edge(b,c[0],c[1]),dx=Math.sign(c[0]-b.x),dy=Math.sign(c[1]-b.y),w=[c[0]-dx*12,c[1]-dy*12];
@@ -1014,8 +1087,9 @@ function arrowPath(src,dst){
 function drawArrows(layer,from,prefix){
   layer.innerHTML="";if(!from||ISO)return;
   const pairs={};
-  Q[from].cx.forEach(([t])=>{if(t!=="all")(pairs[t]=pairs[t]||{}).out=1});
-  incoming(from).forEach(o=>{(pairs[o]=pairs[o]||{}).inn=1});
+  if(Q[from].ext)return; // les liens avec les voisins se lisent par la mise en évidence, sans flèche
+  Q[from].cx.forEach(([t])=>{if(t!=="all"&&!Q[t].ext)(pairs[t]=pairs[t]||{}).out=1});
+  incoming(from).forEach(o=>{if(!Q[o].ext)(pairs[o]=pairs[o]||{}).inn=1});
   Object.entries(pairs).sort((a,b)=>(a[1].out?1:0)-(b[1].out?1:0)).forEach(([o,p])=>{
     const both=p.out&&p.inn,src=p.out?from:o,dst=p.out?o:from,col=p.out?from:o,d=arrowPath(src,dst);
     const g=S("g",{class:"flow","data-other":o},layer);
@@ -1031,11 +1105,14 @@ let M=buildMap(svg,true);
 let sel=null, role=null;
 
 function targets(id){const s=new Set();(Q[id].cx||[]).forEach(([t])=>{if(t==="all")ORDER.forEach(o=>s.add(o));else s.add(t)});s.delete(id);return s}
-function incoming(id){return ORDER.filter(o=>o!==id&&Q[o].cx.some(([t])=>t===id))}
-function qbtn(id,sub){const q=Q[id];return `<button type="button" class="qlink" data-go="${id}" style="--c:var(--${id})"><span class="mini">${q.n}</span><span><b>${q.name}</b>${sub?`<small>${sub}</small>`:""}</span></button>`}
+function incoming(id){return ALL_IDS.filter(o=>o!==id&&(Q[o].cx||[]).some(([t])=>t===id))}
+function qbtn(id,sub){const q=Q[id];return `<button type="button" class="qlink" data-go="${id}" style="--c:var(--${id})"><span class="mini">${q.n||(q.ext?"↗":"•")}</span><span><b>${q.name}</b>${sub?`<small>${sub}</small>`:""}</span></button>`}
 
 function apply(){
   const W=role?WHERE[role]:null,lit=sel?new Set([...targets(sel),...incoming(sel)]):W?new Set(Object.keys(W)):null;
+  if(lit&&sel===CENTER)STAND_IDS.forEach(i=>lit.add(i));
+  if(lit&&STAND_IDS.includes(sel))lit.add(CENTER);
+  if(lit&&W&&W[CENTER])STAND_IDS.forEach(i=>lit.add(i));
   svg.classList.toggle("has-sel",!!lit);
   svg.classList.toggle("sel-q2",sel==="q2");
   svg.querySelectorAll(".qd").forEach(g=>{const id=g.dataset.q;
@@ -1047,36 +1124,41 @@ function apply(){
 }
 function renderPanel(){
   queueMicrotask(()=>{if(!panel.querySelector(".back"))panel.insertAdjacentHTML("afterbegin",`<button type="button" class="btn back">↑ Revenir à la carte</button>`)});
-  if(sel&&Q[sel].ext){const q=Q[sel];
+  if(sel&&Q[sel].stand){const q=Q[sel];
+    panel.innerHTML=`<div class="p-head" style="--c:var(--q1)"><span class="badge" style="background:var(--q1)">1</span><div><p class="eyebrow">La halle du marché · un stand</p><h2>${q.name}</h2><p class="fnline">${q.fn}</p></div></div>
+      <p>${q.lead}</p><h3>En lien avec <span class="flowkey">flèches sur la carte</span></h3><ul class="links">${q.cx.map(([t,txt])=>`<li>${qbtn(t,txt)}</li>`).join("")}</ul>
+      <p style="margin-top:14px">${qbtn("q1","Revenir à la halle du marché")}</p>`;return}
+  if(sel&&Q[sel].ext){const q=Q[sel];const inc=incoming(sel);
     panel.innerHTML=`<div class="p-head" style="--c:var(--${sel})"><span class="badge" style="background:var(--${sel})">↗</span><div><p class="eyebrow">Hors les murs · ${q.place}</p><h2>${q.name}</h2></div></div>
       ${q.full?`<p class="lead" style="margin-top:0">${q.full}</p>`:""}<p>${q.lead}</p>
+      ${(q.cx.length||inc.length)?`<h3>En lien avec</h3><ul class="links">${q.cx.map(([t,txt])=>`<li>${qbtn(t,txt)}</li>`).join("")}${inc.map(o=>`<li>${qbtn(o,Q[o].cx.find(([t])=>t===sel)[1])}</li>`).join("")}</ul>`:""}
       <h3>Un territoire voisin</h3><p>${NEIGH_INTRO}</p>
       <p class="note" style="--c:var(--${sel})">${NEIGH_COMMON}</p>`;return}
-  if(sel){const q=Q[sel];let h=`<div class="p-head" style="--c:var(--${sel})"><span class="badge">${q.n}</span><div><p class="eyebrow">Quartier ${q.n} · ${q.place}</p><h2>${q.name}</h2></div></div>
+  if(sel){const q=Q[sel];let h=`<div class="p-head" style="--c:var(--${sel})"><span class="badge">${q.n}</span><div><p class="eyebrow">Quartier ${q.n}</p><h2>${q.name}</h2><p class="fnline">${q.fn}</p></div></div>
     <div style="--c:var(--${sel})"><p class="lead">${q.lead}</p><p>${q.text}</p>`;
     q.sections.forEach(s=>{h+=`<h3>${s.title}</h3>`;
       if(s.roles){h+=`<dl>`+ROLES.filter(r=>r.g==="team").map(r=>`<div><dt>${r.name}</dt><dd>${r.mission}. ${r.contrib}.</dd></div>`).join("")+`</dl>`}
       else h+=`<dl>`+s.items.map(([t,d])=>`<div><dt>${t}</dt><dd>${d}</dd></div>`).join("")+`</dl>`});
     if(q.note)h+=`<h3>À retenir</h3><p class="note">${q.note}</p>`;
-    h+=`<h3>Ce quartier alimente <span class="flowkey">flèches sur la carte</span></h3><ul class="links">`+q.cx.map(([t,txt])=>t==="all"?`<li><p class="note" style="margin:0">Tous les quartiers : ${txt.replace(/^.*?: /,"")}</p></li>`:`<li>${qbtn(t,txt)}</li>`).join("")+`</ul>`;
+    h+=`<h3>Ce quartier alimente <span class="flowkey">flèches sur la carte</span></h3><ul class="links">`+q.cx.map(([t,txt])=>t==="all"?`<li><p class="note" style="margin:0">Tous les quartiers : ${txt.replace(/^.*?: /,"")}</p></li>`:`<li>${qbtn(t,txt)}</li>`).join("")+(sel===CENTER?`</ul><h3>Les quatre stands</h3><ul class="links">${STAND_IDS.map(i=>`<li>${qbtn(i,Q[i].fn)}</li>`).join("")}`:"")+`</ul>`;
     const inc=incoming(sel);if(inc.length)h+=`<h3>Il reçoit de</h3><ul class="links">`+inc.map(o=>`<li>${qbtn(o,Q[o].cx.find(([t])=>t===sel)[1])}</li>`).join("")+`</ul>`;
     panel.innerHTML=h+`</div>`;}
   else if(role){const r=ROLES.find(x=>x.id===role);
     panel.innerHTML=`<p class="eyebrow" style="--c:var(--ink-2)">${r.g==="team"?"Équipe produit":"Écosystème utilisateurs"}</p><h2>${r.name}</h2>
-      <p class="lead">${r.mission}.</p><p>${r.contrib}.</p>${(()=>{const W=WHERE[r.id],L=k=>ORDER.filter(id=>W[id]&&W[id][0]===k).map(id=>`<li>${qbtn(id,W[id][1])}</li>`).join("");
+      <p class="lead">${r.mission}.</p><p>${r.contrib}.</p>${(()=>{const W=WHERE[r.id],L=k=>ALL_IDS.filter(id=>W[id]&&W[id][0]===k).map(id=>`<li>${qbtn(id,W[id][1])}</li>`).join("");
         const c=L("c"),p=L("p");return (c?`<h3>Au cœur</h3><ul class="links">${c}</ul>`:"")+(p?`<h3>Contribue</h3><ul class="links contrib">${p}</ul>`:"")})()}
       <p class="hint" style="margin-top:14px">Sur la carte, les quartiers où le rôle est au cœur sont pleinement visibles, ceux où il contribue sont atténués.</p>
       <p class="note" style="--c:var(--ink-2);margin-top:12px">Répartition proposée à partir des missions de chaque rôle. Le cadre commun ne la précise pas : elle reste à valider.</p>`}
   else{panel.innerHTML=`<h2>Comment lire la carte</h2>
     <p style="margin-top:10px">Le mode produit est une ville. Chaque quartier est un pilier de la démarche ; les rues et la ligne de tram montrent comment ils échangent.</p>
     <dl style="margin:14px 0">
-      <div><dt>Au centre, les acteurs et l’écosystème</dt><dd>L’équipe et les usagers sont au cœur de la ville : tous les quartiers travaillent avec eux et pour eux.</dd></div>
-      <div><dt>La mairie</dt><dd>La gouvernance (vision, feuille de route, CMI) valide et alimente tous les quartiers.</dd></div>
-      <div><dt>En boucle, la ligne produit</dt><dd>Comprendre, construire, livrer, exploiter, mesurer, décider… puis recommencer. On avance par itérations, pas en ligne droite.</dd></div>
-      <div><dt>Hors les murs, les territoires voisins</dt><dd>Atelier numérique, DSPN et DPNC : la cité est reliée à d’autres territoires du service numérique, avec qui elle construit des trajectoires de valeur.</dd></div>
-      <div><dt>Tout autour, les remparts</dt><dd>Sécurité, accessibilité, RGPD et souveraineté protègent toute la ville, dès la conception.</dd></div>
+      <div><dt>Au centre, la halle du marché</dt><dd>Les acteurs et l’écosystème sont au cœur de la ville, répartis en quatre stands : l’équipe produit, le sponsor et les DG métier, les utilisateurs et les usagers.</dd></div>
+      <div><dt>Dans le sens des aiguilles d’une montre</dt><dd>De la mairie (2) à l’observatoire (8), les quartiers suivent l’ordre de leurs numéros.</dd></div>
+      <div><dt>En boucle, la ligne produit</dt><dd>Décider, comprendre, construire, livrer, exploiter, mesurer… puis recommencer. On avance par itérations, pas en ligne droite.</dd></div>
+      <div><dt>Tout autour, les remparts</dt><dd>Sécurité et architecture protègent toute la ville, dès la conception. Le donjon porte le quartier 6.</dd></div>
+      <div><dt>Hors les murs, les territoires voisins</dt><dd>Atelier numérique, DPNC, DSPN, SDISA et CSIRT : la cité construit avec eux des trajectoires de valeur.</dd></div>
     </dl>
-    <h3>Les huit quartiers</h3><ul class="links">${ORDER.map(id=>`<li>${qbtn(id,Q[id].place)}</li>`).join("")}</ul>
+    <h3>Les huit quartiers</h3><ul class="links">${ORDER.map(id=>`<li>${qbtn(id,Q[id].fn)}</li>`).join("")}</ul>
     <p class="hint" style="margin-top:14px">Cliquez sur un quartier, ou utilisez <kbd>←</kbd> <kbd>→</kbd>. Choisissez un rôle en haut pour voir où il intervient.</p>`}
 }
 const narrow=()=>matchMedia("(max-width: 1199px)").matches;
@@ -1084,7 +1166,7 @@ function reveal(){if(narrow())panel.scrollIntoView({behavior:matchMedia("(prefer
 function select(id,user){sel=id;role=null;apply();try{history.replaceState(null,"",id?"#"+id:"#carte")}catch(e){}if(user&&id)reveal()}
 
 function bind(){svg.querySelectorAll(".qd:not([data-nokb])").forEach(g=>{
-  g.setAttribute("tabindex","0");g.setAttribute("role","button");g.setAttribute("aria-label",(Q[g.dataset.q].ext?"Territoire voisin : ":"Quartier "+Q[g.dataset.q].n+" : ")+Q[g.dataset.q].name)})}
+  g.setAttribute("tabindex","0");g.setAttribute("role","button");g.setAttribute("aria-label",(Q[g.dataset.q].ext?"Territoire voisin : ":Q[g.dataset.q].stand?"Stand de la halle du marché : ":"Quartier "+Q[g.dataset.q].n+" : ")+Q[g.dataset.q].name)})}
 bind();
 svg.addEventListener("click",e=>{const g=e.target.closest(".qd");if(g&&Q[g.dataset.q])select(sel===g.dataset.q?null:g.dataset.q,true)});
 svg.addEventListener("keydown",e=>{const g=e.target.closest(".qd");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();select(g.dataset.q)}});
@@ -1112,18 +1194,18 @@ document.addEventListener("keydown",e=>{if(view!=="map"||e.target.closest("input
 
 /* ---------- version à plat ---------- */
 function card(id){const q=Q[id];
-  const cx=q.cx.map(([t])=>t==="all"?"tous les quartiers":Q[t].n+" "+Q[t].short);
-  return `<article class="card" style="--c:var(--${id});order:${q.n}"><div class="p-head"><span class="badge">${q.n}</span><div><p class="eyebrow">${q.place}</p><h2>${q.name}</h2></div></div>
+  const cx=q.cx.map(([t])=>t==="all"?"tous les quartiers":(Q[t].n?Q[t].n+" ":"")+Q[t].short);
+  return `<article class="card" style="--c:var(--${id});order:${q.n}"><div class="p-head"><span class="badge">${q.n}</span><div><h2>${q.name}</h2><p class="fnline">${q.fn}</p></div></div>
     <p class="lead">${q.lead}</p><ul>${q.poster.map(x=>`<li>${x}</li>`).join("")}</ul><p class="cx"><b>→</b> Alimente : ${cx.join(" · ")}</p></article>`}
 function buildPoster(){
   const sh=document.getElementById("sheet");
   sh.innerHTML=`<div class="sh-head"><div><p class="kicker">SNUM · Sous-direction projets produits</p><h1>[nom à trouver]</h1>
       <p class="sub">Comprendre un problème réel d’usagers, construire par itérations, mesurer, sécuriser et faire vivre le service en continu. Inspiré de l’approche Startup d’État / beta.gouv.fr de la DINUM.</p></div>
-    <div class="sh-legend"><span><i class="lg-c"></i>Au centre : acteurs et écosystème</span><span><i class="lg-t"></i>Ligne produit : la boucle</span>
-      <span><i class="lg-w"></i>Remparts : sécurité et conformité</span><span><i class="lg-e"></i>Hors les murs : territoires voisins</span><span><b style="color:var(--ink)">1 → 8</b>&nbsp;numéros du cadre commun</span></div></div>
-    <div class="sh-body"><div class="sh-col">${card("q3")}${card("q2")}${card("q8")}</div>
+    <div class="sh-legend"><span><i class="lg-c"></i>Au centre : la halle du marché</span><span><i class="lg-t"></i>Ligne produit : la boucle</span>
+      <span><i class="lg-w"></i>Remparts : sécurité et architecture</span><span><i class="lg-e"></i>Hors les murs : territoires voisins</span><span><b style="color:var(--ink)">1 → 8</b>&nbsp;numéros du cadre commun</span></div></div>
+    <div class="sh-body"><div class="sh-col">${card("q2")}${card("q8")}${card("q7")}</div>
       <div class="sh-center"><svg id="pmap" role="img" aria-label="Carte de la ville du mode produit"></svg><div class="sh-pair">${card("q1")}${card("q6")}</div></div>
-      <div class="sh-col">${card("q4")}${card("q5")}${card("q7")}</div></div>`;
+      <div class="sh-col">${card("q3")}${card("q4")}${card("q5")}</div></div>`;
   buildMap(document.getElementById("pmap"),false);
 }
 function fitPoster(){const w=document.getElementById("sheet-wrap"),avail=document.getElementById("poster-view").clientWidth;
